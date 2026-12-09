@@ -1,0 +1,61 @@
+body {
+    background-color: #1a1a1a;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.carte {
+    width: 650px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 20px;
+    background-color: #2b2b2b;
+    text-align: center;
+}
+
+.logo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+h1 {
+    color: white;
+    font-size: 30px;
+}
+
+h2 {
+    color: lightgray;
+}
+
+ul {
+    text-align: left;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #3d3d3d;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #444444;
+}
+
+.bouton {
+    display: inline-block;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 8px;
+    text-decoration: none;
+}
