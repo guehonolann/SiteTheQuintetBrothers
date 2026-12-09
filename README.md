@@ -1,2 +1,5 @@
-# SiteTheQuintetBrothers
-Site de présentation du groupe The Quintet Brothers
+# The Quintet Brothers
+
+Mini-site de présentation du groupe de musique The Quintet Brothers.
+
+**Auteur :** Nolann Gueho
