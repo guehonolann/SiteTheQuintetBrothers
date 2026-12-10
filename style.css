@@ -54,7 +54,7 @@ td {
     border-bottom: 1px solid #444444;
 }
 
-.bouton , .instagram {
+.bouton , .instagram , .spotify{
     display: inline-block;
     background-color: white;
     color: black;
@@ -113,4 +113,25 @@ td {
     display: block;
     font-size: 14px;
     color: lightgray;
+}
+
+.lien-spotify {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.lien-spotify:hover {
+    color: #1DB954;
+}
+
+.spotify:hover {
+    background-color: #1DB954;
+    border-color: #1DB954;
+    color: white;
+}
+
+.texte-playlist {
+    margin-top: 25px;
+    margin-bottom: 10px;
 }
