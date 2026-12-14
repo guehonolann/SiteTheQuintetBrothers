@@ -135,3 +135,16 @@ td {
     margin-top: 25px;
     margin-bottom: 10px;
 }
+
+.contenu {
+    display: none;
+    margin-top: 15px;
+}
+
+.contenu.is-open {
+    display: block;
+}
+
+button.bouton {
+    font-size: 16px;
+}
