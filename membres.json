@@ -1,0 +1,32 @@
+[
+    {
+        "nom": "Armand",
+        "photo": "armand.jpg",
+        "instruments": "Saxophone",
+        "bio": "Plutôt discret et réservé en public, il se révèle totalement dès qu'il prend son saxophone en main. Déjà en alternance dans le milieu de la musique, il aborde chaque morceau avec un vrai professionnalisme et une rigueur exemplaire pour apporter la signature soul et jazz du quintet."
+    },
+    {
+        "nom": "Eugène",
+        "photo": "eugene.jpg",
+        "instruments": "Guitare électrique, chant",
+        "bio": "Le charmeur du quintet et un vrai bourreau de travail. Toujours à la recherche du bon réglage et du bon effet, il peaufine chaque solo avec précision et assure aussi bien les riffs à la guitare électrique que le chant en simultané."
+    },
+    {
+        "nom": "Guillaume",
+        "photo": "guillaume.jpg",
+        "instruments": "Piano, claviers",
+        "bio": "Arrivé dans le groupe après que les premiers morceaux aient déjà été finalisés, il met un point d'honneur à maîtriser l'intégralité du répertoire pour être parfaitement au point avec les autres. Travailleur appliqué chez lui dès qu'il trouve l'élan — un petit défi de motivation qu'il partage avec Nolann —, il apporte toute la finesse de son jeu au piano."
+    },
+    {
+        "nom": "Nathan",
+        "photo": "nathan.jpg",
+        "instruments": "Chant, basse",
+        "bio": "Toujours prêt à partager ses histoires et son quotidien avec ses amis, ce grand cinéphile passionné de belles musiques de film travaille les morceaux à l'oreille en les écoutant en boucle. Ancien pianiste du groupe avant l'arrivée de Guillaume, il se consacre désormais au chant tout en relevant le défi de se mettre à la basse."
+    },
+    {
+        "nom": "Nolann",
+        "photo": "nolann.jpg",
+        "instruments": "Batterie",
+        "bio": "Véritable boule d'énergie derrière ses fûts, il part souvent dans ses délires et a parfois du mal à garder sa concentration, mais c'est aussi ce qui met l'ambiance. Plus adepte des moments de détente et des parties de fléchettes pendant les pauses que des longues séances de travail, il garde malgré tout la bonne humeur au cœur du groupe."
+    }
+]
