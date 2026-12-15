@@ -33,8 +33,6 @@ const chargerMembres = async () => {
     cartes.forEach((carte, index) => {
         const membre = membres[index];
 
-        carte.addEventListener("mouseenter", () => afficherMembre(membre));
-
         carte.addEventListener("click", () => {
             if (fiche.classList.contains("is-open") && ficheNom.textContent === membre.nom) {
                 fiche.classList.remove("is-open");
