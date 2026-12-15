@@ -36,7 +36,11 @@ const chargerMembres = async () => {
         carte.addEventListener("mouseenter", () => afficherMembre(membre));
 
         carte.addEventListener("click", () => {
-            fiche.classList.remove("is-open");
+            if (fiche.classList.contains("is-open") && ficheNom.textContent === membre.nom) {
+                fiche.classList.remove("is-open");
+            } else {
+                afficherMembre(membre);
+            }
         });
     });
 };
