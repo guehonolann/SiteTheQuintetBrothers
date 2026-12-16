@@ -228,3 +228,31 @@ td {
         font-size: 13px;
     }
 }
+
+.concertsFuturs, .concertsPassers {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.concertsFuturs p, .concertsPassers p {
+    background-color: #1f1f1f;
+    border: 1px solid #444444;
+    border-radius: 12px;
+    padding: 15px 18px;
+    margin: 0;
+    color: lightgray;
+    line-height: 1.5;
+}
+
+.concertsFuturs p strong, .concertsPassers p strong {
+    color: white;
+    font-size: 17px;
+}
+
+.concertsFuturs p:hover, .concertsPassers p:hover {
+    background-color: #353535;
+    border-color: #E09F5A;
+}
