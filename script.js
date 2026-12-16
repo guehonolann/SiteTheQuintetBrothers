@@ -44,3 +44,45 @@ const chargerMembres = async () => {
 };
 
 chargerMembres();
+
+const tbody = document.querySelector("tbody");
+const inputRecherche = document.querySelector("#input-recherche");
+const zoneResultats = document.querySelector("#resultats-recherche");
+
+const chargerMorceaux = async () => {
+    const reponce_morceaux = await fetch("morceaux.json");
+    const morceaux = await reponce_morceaux.json();
+
+    morceaux.forEach((morceau) => {
+        tbody.insertAdjacentHTML(
+            "afterbegin",
+            `<tr>
+                <td><a href="${morceau.lien}" target="_blank" class="lien-spotify">${morceau.titre}</a></td>
+                <td>${morceau.artiste}</td>
+                <td>${morceau.style}</td>
+            </tr>`
+        );
+    });
+
+    inputRecherche.addEventListener("input", () => {
+        zoneResultats.innerHTML = "";
+        if (inputRecherche.value === "") {
+                return;
+            }
+        zoneResultats.insertAdjacentHTML("afterbegin", "<h3>Résultats de la recherche :</h3>");
+        morceaux.forEach((morceau) => {
+            if (morceau.titre.length >= inputRecherche.value.length) {
+                const saisie = morceau.titre.substring(0, inputRecherche.value.length);
+                if (saisie.toLowerCase() === inputRecherche.value.toLowerCase()) {
+                    zoneResultats.insertAdjacentHTML(
+                        "beforeend",
+                        `<p><a href="${morceau.lien}" target="_blank" class="lien-spotify">${morceau.titre}</a> - ${morceau.artiste} (${morceau.style})</p>`
+                    );
+                }
+            }
+        });
+    });
+
+};
+
+chargerMorceaux();
