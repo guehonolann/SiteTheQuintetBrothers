@@ -179,18 +179,8 @@ td {
 }
 
 .contenu {
-    display: none;
     margin-top: 15px;
 }
-
-.contenu.is-open {
-    display: block;
-}
-
-button.bouton {
-    font-size: 16px;
-}
-
 .recherche {
     margin-bottom: 15px;
 }
@@ -210,4 +200,31 @@ button.bouton {
 
 #input-recherche:focus {
     border-color: #E09F5A;
+}
+
+@media (max-width: 650px) {
+    .carte {
+        width: 95%;
+        padding: 14px;
+    }
+
+    .fiche-membre.is-open {
+        flex-direction: column;
+        text-align: center;
+        padding: 14px;
+        gap: 12px;
+    }
+
+    .fiche-bio {
+        text-align: left;
+    }
+
+    .contenu {
+        overflow: auto;
+    }
+
+    th, td {
+        padding: 8px 6px;
+        font-size: 13px;
+    }
 }
