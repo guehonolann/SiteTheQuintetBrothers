@@ -1,9 +1,9 @@
 [
     {
-        "titre": "Hit the Road Jack",
-        "artiste": "Ray Charles",
-        "style": "Soul / Blues",
-        "lien": "https://open.spotify.com/intl-fr/track/2HoqbEOXgbDSLZ5XCePEXt?si=cc5778111fd644a6"
+        "titre": "Careless Whisper",
+        "artiste": "George Michael",
+        "style": "Pop / Soul",
+        "lien": "https://open.spotify.com/intl-fr/track/5WDLRQ3VCdVrKw0njWe5E5?si=2cc69fb17b6046da"
     },
     {
         "titre": "Cradles",
@@ -18,22 +18,16 @@
         "lien": "https://open.spotify.com/intl-fr/track/70LcF31zb1H0PyJoS1Sx1r?si=3ca25d9efa864ed6"
     },
     {
-        "titre": "Road to Freedom",
-        "artiste": "Lenny Kravitz",
-        "style": "Rock / Soul",
-        "lien": "https://open.spotify.com/intl-fr/track/1UavIKO5QdLEW5qMQLBmmk?si=723cb0b5ad0541de"
+        "titre": "Hit the Road Jack",
+        "artiste": "Ray Charles",
+        "style": "Soul / Blues",
+        "lien": "https://open.spotify.com/intl-fr/track/2HoqbEOXgbDSLZ5XCePEXt?si=cc5778111fd644a6"
     },
     {
-        "titre": "Careless Whisper",
-        "artiste": "George Michael",
-        "style": "Pop / Soul",
-        "lien": "https://open.spotify.com/intl-fr/track/5WDLRQ3VCdVrKw0njWe5E5?si=2cc69fb17b6046da"
-    },
-    {
-        "titre": "Sway",
-        "artiste": "Michael Bublé",
-        "style": "Jazz / Swing",
-        "lien": "https://open.spotify.com/intl-fr/track/2ajUl8lBLAXOXNpG4NEPMz?si=dc5498cd73e8438b"
+        "titre": "Hotel California",
+        "artiste": "Eagles",
+        "style": "Rock classique",
+        "lien": "https://open.spotify.com/intl-fr/track/40riOy7x9W7GXjyGp4pjAv?si=798493a39c674f90"
     },
     {
         "titre": "Just the Two of Us",
@@ -42,9 +36,21 @@
         "lien": "https://open.spotify.com/intl-fr/track/5fdNHVZHbWB1AaXk4RBGVD?si=9f6da5c7b07242e6"
     },
     {
-        "titre": "Hotel California",
-        "artiste": "Eagles",
-        "style": "Rock classique",
-        "lien": "https://open.spotify.com/intl-fr/track/40riOy7x9W7GXjyGp4pjAv?si=798493a39c674f90"
+        "titre": "Road to Freedom",
+        "artiste": "Lenny Kravitz",
+        "style": "Rock / Soul",
+        "lien": "https://open.spotify.com/intl-fr/track/1UavIKO5QdLEW5qMQLBmmk?si=723cb0b5ad0541de"
+    },
+    {
+        "titre": "Smooth Operator",
+        "artiste": "Sade",
+        "style": "Smooth Jazz / Soul",
+        "lien": "https://open.spotify.com/intl-fr/track/7pLuEMFougkSHXrPBtNxTR?si=d84a44f5d16147ab"
+    },
+    {
+        "titre": "Sway",
+        "artiste": "Michael Bublé",
+        "style": "Jazz / Swing",
+        "lien": "https://open.spotify.com/intl-fr/track/2ajUl8lBLAXOXNpG4NEPMz?si=dc5498cd73e8438b"
     }
 ]
