@@ -1,0 +1,37 @@
+[
+    {
+        "titre": "Fête de la Musique",
+        "date": "2026-06-21",
+        "heure": "20h30",
+        "lieu": "Place de l'Église, Ligné (44)",
+        "infos": "Scène extérieure en centre-ville — Entrée libre"
+    },
+    {
+        "titre": "Concert Privé — Soirée Anniversaire",
+        "date": "2026-11-21",
+        "heure": "21h00",
+        "lieu": "Salle des Charmilles, Mouzeil (44)",
+        "infos": "Set soul, jazz et rock pour ouverture de soirée"
+    },
+    {
+        "titre": "Scène Ouverte Hivernale",
+        "date": "2027-02-13",
+        "heure": "20h00",
+        "lieu": "Le Ferrailleur, Nantes (44)",
+        "infos": "Première partie — Réservation conseillée"
+    },
+    {
+        "titre": "Concert de Printemps",
+        "date": "2027-04-17",
+        "heure": "19h30",
+        "lieu": "Théâtre Quartier Libre, Ancenis-Saint-Géréon (44)",
+        "infos": "Set complet de 1h30 avec morceaux inédits"
+    },
+    {
+        "titre": "Fête de la Musique 2027",
+        "date": "2027-06-21",
+        "heure": "21h00",
+        "lieu": "Bords de Loire, Oudon (44)",
+        "infos": "Concert plein air — Entrée gratuite"
+    }
+]
