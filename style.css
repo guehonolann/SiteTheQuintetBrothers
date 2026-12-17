@@ -102,6 +102,7 @@ td {
 .membre:hover {
     background-color: #353535;
     border-color: #E09F5A;
+    cursor: pointer;
 }
 
 .nom {
@@ -158,8 +159,8 @@ td {
 }
 
 .lien-spotify {
-    color: white;
-    text-decoration: none;
+    color: #E09F5A;
+    text-decoration: underline;
     font-weight: bold;
 }
 
